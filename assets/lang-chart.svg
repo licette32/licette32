@@ -2,22 +2,22 @@
   <rect width="480" height="250" fill="#0b1120" rx="10"/>
   <text x="22" y="28" font-family="monospace" font-size="13" font-weight="bold" fill="#60a5fa">Top Languages by Repo</text>
   <line x1="22" y1="40" x2="458" y2="40" stroke="#60a5fa" stroke-width="0.5" opacity="0.25"/>
-  <path d="M 115.00 63.00 A 85 85 0 0 1 134.00 230.85 L 125.51 193.81 A 47 47 0 0 0 115.00 101.00 Z" fill="#38bdf8" stroke="#0b1120" stroke-width="2"/>
-  <path d="M 134.00 230.85 A 85 85 0 0 1 33.22 171.19 L 69.78 160.82 A 47 47 0 0 0 125.51 193.81 Z" fill="#34d399" stroke="#0b1120" stroke-width="2"/>
-  <path d="M 33.22 171.19 A 85 85 0 0 1 34.47 120.80 L 70.47 132.96 A 47 47 0 0 0 69.78 160.82 Z" fill="#a78bfa" stroke="#0b1120" stroke-width="2"/>
-  <path d="M 34.47 120.80 A 85 85 0 0 1 55.97 86.84 L 82.36 114.18 A 47 47 0 0 0 70.47 132.96 Z" fill="#fbbf24" stroke="#0b1120" stroke-width="2"/>
-  <path d="M 55.97 86.84 A 85 85 0 0 1 77.84 71.55 L 94.45 105.73 A 47 47 0 0 0 82.36 114.18 Z" fill="#f87171" stroke="#0b1120" stroke-width="2"/>
-  <path d="M 77.84 71.55 A 85 85 0 0 1 90.36 66.65 L 101.37 103.02 A 47 47 0 0 0 94.45 105.73 Z" fill="#2dd4bf" stroke="#0b1120" stroke-width="2"/>
-  <path d="M 90.36 66.65 A 85 85 0 0 1 98.80 64.56 L 106.04 101.86 A 47 47 0 0 0 101.37 103.02 Z" fill="#fb923c" stroke="#0b1120" stroke-width="2"/>
-  <path d="M 98.80 64.56 A 85 85 0 0 1 115.00 63.00 L 115.00 101.00 A 47 47 0 0 0 106.04 101.86 Z" fill="#e879f9" stroke="#0b1120" stroke-width="2"/>
+  <path d="M 115.00 63.00 A 85 85 0 0 1 133.22 231.02 L 125.07 193.91 A 47 47 0 0 0 115.00 101.00 Z" fill="#38bdf8" stroke="#0b1120" stroke-width="2"/>
+  <path d="M 133.22 231.02 A 85 85 0 0 1 33.11 170.77 L 69.72 160.59 A 47 47 0 0 0 125.07 193.91 Z" fill="#34d399" stroke="#0b1120" stroke-width="2"/>
+  <path d="M 33.11 170.77 A 85 85 0 0 1 34.57 120.52 L 70.52 132.80 A 47 47 0 0 0 69.72 160.59 Z" fill="#a78bfa" stroke="#0b1120" stroke-width="2"/>
+  <path d="M 34.57 120.52 A 85 85 0 0 1 56.10 86.72 L 82.43 114.11 A 47 47 0 0 0 70.52 132.80 Z" fill="#fbbf24" stroke="#0b1120" stroke-width="2"/>
+  <path d="M 56.10 86.72 A 85 85 0 0 1 77.94 71.50 L 94.51 105.70 A 47 47 0 0 0 82.43 114.11 Z" fill="#f87171" stroke="#0b1120" stroke-width="2"/>
+  <path d="M 77.94 71.50 A 85 85 0 0 1 90.42 66.63 L 101.41 103.01 A 47 47 0 0 0 94.51 105.70 Z" fill="#2dd4bf" stroke="#0b1120" stroke-width="2"/>
+  <path d="M 90.42 66.63 A 85 85 0 0 1 98.85 64.55 L 106.07 101.86 A 47 47 0 0 0 101.41 103.01 Z" fill="#fb923c" stroke="#0b1120" stroke-width="2"/>
+  <path d="M 98.85 64.55 A 85 85 0 0 1 115.00 63.00 L 115.00 101.00 A 47 47 0 0 0 106.07 101.86 Z" fill="#e879f9" stroke="#0b1120" stroke-width="2"/>
   <circle cx="115" cy="148" r="45" fill="#0b1120"/>
   <line x1="205" y1="48" x2="205" y2="234" stroke="#94a3b8" stroke-width="0.4" opacity="0.3"/>
   <circle cx="226" cy="64.0" r="5" fill="#38bdf8"/>
   <text x="236" y="64.0" font-family="monospace" font-size="11" fill="#e2e8f0" dominant-baseline="middle">Python</text>
-  <text x="464" y="64.0" font-family="monospace" font-size="11" fill="#60a5fa" font-weight="bold" text-anchor="end" dominant-baseline="middle">46.4%</text>
+  <text x="464" y="64.0" font-family="monospace" font-size="11" fill="#60a5fa" font-weight="bold" text-anchor="end" dominant-baseline="middle">46.6%</text>
   <circle cx="226" cy="85.5" r="5" fill="#34d399"/>
   <text x="236" y="85.5" font-family="monospace" font-size="11" fill="#e2e8f0" dominant-baseline="middle">TypeScript</text>
-  <text x="464" y="85.5" font-family="monospace" font-size="11" fill="#60a5fa" font-weight="bold" text-anchor="end" dominant-baseline="middle">24.2%</text>
+  <text x="464" y="85.5" font-family="monospace" font-size="11" fill="#60a5fa" font-weight="bold" text-anchor="end" dominant-baseline="middle">24.1%</text>
   <circle cx="226" cy="107.0" r="5" fill="#a78bfa"/>
   <text x="236" y="107.0" font-family="monospace" font-size="11" fill="#e2e8f0" dominant-baseline="middle">JavaScript</text>
   <text x="464" y="107.0" font-family="monospace" font-size="11" fill="#60a5fa" font-weight="bold" text-anchor="end" dominant-baseline="middle">9.6%</text>
@@ -35,5 +35,5 @@
   <text x="464" y="193.0" font-family="monospace" font-size="11" fill="#60a5fa" font-weight="bold" text-anchor="end" dominant-baseline="middle">1.6%</text>
   <circle cx="226" cy="214.5" r="5" fill="#e879f9"/>
   <text x="236" y="214.5" font-family="monospace" font-size="11" fill="#e2e8f0" dominant-baseline="middle">Other</text>
-  <text x="464" y="214.5" font-family="monospace" font-size="11" fill="#60a5fa" font-weight="bold" text-anchor="end" dominant-baseline="middle">3.1%</text>
+  <text x="464" y="214.5" font-family="monospace" font-size="11" fill="#60a5fa" font-weight="bold" text-anchor="end" dominant-baseline="middle">3.0%</text>
 </svg>
